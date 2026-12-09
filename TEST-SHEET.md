@@ -1,10 +1,10 @@
 # Test A1 on the Pixel: the sheet
 
-Throwaway trial code; none of it is the app. Your part is to press the buttons and say, for each run, **whether you heard the beep**. Claude reads the phone's log over the cable after each part. About fourteen runs of two to three minutes each.
+Throwaway trial code; none of it is the app. Your part is to press the buttons and say, for each run, **whether you heard the beep**. After each part you press **Copy log** in the app and paste the log to Claude (no cable is used: the app is installed from its GitHub page). About fourteen runs of two to three minutes each.
 
 ## Before the first run
 
-1. Phone plugged in, USB debugging allowed. Claude installs the test app ("A1 alarm test") and makes sure Android's audio rule is at the phone's own setting, with no test override left on.
+1. On the Pixel, open https://github.com/HKBar1sta/a1-alarm-test/releases in the browser, download `a1-alarm.apk` and open it; allow the browser to install apps when the phone asks ("A1 alarm test" appears). With no cable, Android's audio rule cannot be checked or reset from the computer: it is at the phone's own setting unless a test command was ever run on this phone, which the log cannot show.
 2. Open it. Press **Ask for notifications** and allow.
 3. Press **Open exact-timing settings** and switch "Allow setting alarms and reminders" **on**. Go back.
 4. Set the phone's **alarm volume** to about half (Settings › Sound). Leave it there for the whole test.
@@ -39,7 +39,7 @@ Throwaway trial code; none of it is the app. Your part is to press the buttons a
 
 If S1 is silent in run 1 and S2 beeps in run 2, use S2 for runs 5 to 9.
 
-After run 9: ringer back to normal, Do Not Disturb off. Tell Claude; it reads the log.
+After run 9: ringer back to normal, Do Not Disturb off. Press **Copy log** and paste it to Claude.
 
 ## Part 2: exact timing refused
 
@@ -60,4 +60,4 @@ Leave a few minutes between runs 12, 13 and 14: Android may quieten notification
 - Nothing about stock Android: this is GrapheneOS.
 - Nothing about the permission a calendar app may be given automatically by Google Play (`USE_EXACT_ALARM`): the test app uses the one you switch by hand, so that both states can be tried.
 - Nothing about the whole screen on a locked phone (test A3), restarts or dozing overnight (test A2).
-- The app is installed by cable, not from a store.
+- The app is installed from a file, not from a store.
